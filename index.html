@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Countdown Timer</h1>
+    
+    <form id="countdownForm">
+      <label for="title">Event Title:</label>
+      <input type="text" id="title" placeholder="Enter your event title" required />
+
+      <label for="date">Pick a Date:</label>
+      <input type="date" id="date" required />
+
+      <button type="submit">Start Countdown</button>
+    </form>
+
+    <div id="countdown" class="hidden">
+      <h2 id="countdownTitle"></h2>
+      <div class="time-box">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Minutes</small></div>
+        <div><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
